@@ -2,9 +2,9 @@ SHELL := /bin/bash
 
 # ── CodeBuddy DEB download config ──────────────────────────────────
 # Only update these three values when a new version is released.
-CB_VERSION  := 4.11.3
-CB_BUILD    := 37298507
-CB_HASH     := 2345dde1
+CB_VERSION  := 4.12.0
+CB_BUILD    := 37847260
+CB_HASH     := b4c35ed0
 # ───────────────────────────────────────────────────────────────────
 CB_BASE_URL     := https://download.codebuddy.cn/aiide/linux-x64/CodeBuddy-linux-x64-
 CB_SUFFIX       := -cn.deb

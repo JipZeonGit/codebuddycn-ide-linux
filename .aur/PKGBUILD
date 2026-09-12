@@ -9,9 +9,9 @@
 # Tencent's proprietary CodeBuddy service license, NOT this MIT notice.
 
 pkgname=codebuddy-ide-cn
-_cb_ver=4.11.3
-_cb_build=37298507
-_cb_hash=2345dde1
+_cb_ver=4.12.0
+_cb_build=37847260
+_cb_hash=b4c35ed0
 pkgver="${_cb_ver}.${_cb_build}"
 pkgrel=1
 pkgdesc='腾讯云代码助手CodeBuddy IDE，是一款辅助编码工具。'
@@ -56,7 +56,7 @@ noextract=(
 )
 
 sha256sums=(
-    'd0770a4563535226daace0a57f39812bc8a23aa758073a06fb77857efea888e8'
+    '1d6d88eb13bb04f4953fc3702130f28cd8bb8b0a5688cd5023230ff2cfcdf7f0'
     'SKIP'
     'b3260549a765c478dc33680c7b9a1a30e5a038456e340d6d25f7748390724241'
 )
